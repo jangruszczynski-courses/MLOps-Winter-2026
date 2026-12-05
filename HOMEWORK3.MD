@@ -78,7 +78,7 @@ Pick any of the challenges below:
 
 ### Deadline:
 * The homework was published on 05.12.2026, so the deadline is **21.12.2026**.
-* Late submission penalty: **0.5 points** for the first late homework, **0.25 points** for each consecutive one.
+* Submitting the homework late yields a one-time penalty of **0.5 points** for your first late homework, and a one-time penalty of **0.25 points** for each consecutive late homework.
 
 ### Useful links:
 * https://github.com/jangruszczynski-courses/MLOps-AWS-Classes

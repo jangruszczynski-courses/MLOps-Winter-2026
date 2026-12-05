@@ -51,23 +51,8 @@ Pick any of the challenges below:
 * The presentation yields **1 additional point** (2 points in total for students who present).
 
 ### Deadline:
-* Classes on 31.03.2026.
-* Late submission penalty: **0.5 points** for the first late homework, **0.25 points** for each consecutive one.
-
-### Useful links:
-* https://lightning.ai/lightning-ai/studios/image-segmentation-with-pytorch-lightning
-* https://lightning.ai/docs/pytorch/stable/api/lightning.pytorch.loggers.wandb.html
-* https://freedium.cfd/https://pub.aimind.so/optimizing-hyperparameters-with-optuna-a-hands-on-tutorial-bb8e2ffd1801
-* https://github.com/optuna/optuna-examples/blob/main/pytorch/pytorch_lightning_simple.py
-* https://optuna.readthedocs.io/en/stable/tutorial/10_key_features/004_distributed.html
-
-### Grading:
-* The homework yields **1 point**.
-* The presentation yields **1 additional point** (2 points in total for students who present).
-
-### Deadline:
 * Classes on 09.11.2026
-* Late submission penalty: **0.5 points** for the first late homework, **0.25 points** for each consecutive one.
+* Submitting the homework late yields a one-time penalty of **0.5 points** for your first late homework, and a one-time penalty of **0.25 points** for each consecutive late homework.
 
 ### Useful links:
 * https://lightning.ai/lightning-ai/studios/image-segmentation-with-pytorch-lightning
