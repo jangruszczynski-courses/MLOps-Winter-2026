@@ -88,7 +88,7 @@ Pick any of the challenges below:
 
 ### Deadline:
 * Classes on 23.11.2026.
-* Submitting the homework late yields a one-time penalty of 0.25 points.
+* Late submission penalty: **0.5 points** for the first late homework, **0.25 points** for each consecutive one.
 
 ### Useful links:
 * https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/tutorials/Quick_Deploy/PyTorch/README.html

@@ -52,7 +52,7 @@ Pick any of the challenges below:
 
 ### Deadline:
 * Classes on 31.03.2026.
-* Submitting the homework late yields a one-time penalty of 0.25 points.
+* Late submission penalty: **0.5 points** for the first late homework, **0.25 points** for each consecutive one.
 
 ### Useful links:
 * https://lightning.ai/lightning-ai/studios/image-segmentation-with-pytorch-lightning
@@ -67,7 +67,7 @@ Pick any of the challenges below:
 
 ### Deadline:
 * Classes on 09.11.2026
-* Submitting the homework late yields a one-time penalty of 0.25 points.
+* Late submission penalty: **0.5 points** for the first late homework, **0.25 points** for each consecutive one.
 
 ### Useful links:
 * https://lightning.ai/lightning-ai/studios/image-segmentation-with-pytorch-lightning
