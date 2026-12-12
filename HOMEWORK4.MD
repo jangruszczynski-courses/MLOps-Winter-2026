@@ -68,7 +68,8 @@ Below the table, add a summary row: accuracy of RAG vs. accuracy of the agent, a
 * The knowledge source is **niche enough** that the model can't answer most of your questions from its own knowledge. Quick check: ask the bare LLM (no retrieval, no tools) your questions, it should fail on most of them. Put this result in the table too (an extra column is enough).
 * At least **10 questions** with reference answers, covering the question types above.
 * The **results table** is filled in.
-* **Live demo:** you ask a question in the UI and show both answers, the chunks RAG retrieved and the steps the agent took.
+* The UI shows both answers, the chunks RAG retrieved and the steps the agent took (screenshots in the README are enough).
+* **Live demo (optional, but very welcome):** I'd love to see your system running live during the classes: ask it a question and show both answers and the agent's steps. It is not required to get the point.
 * If the agent turns out to be no better than RAG (or worse), that is completely fine, **but you have to justify it (to me in person, do not waste time writing any reports etc)**: show on which questions it lost and why, in your opinion (e.g. a weak model that can't use tools well, bad tool descriptions, the step limit, questions that are too easy).
 
 ### Presentation Guidelines:
@@ -76,7 +77,7 @@ The acceptance criteria above apply to the whole group. Additionally, a small su
 
 5 minute presentation (no slides necessary). **Points below are obligatory to discuss in order to obtain the presentation point.** The presentation (screen sharing and your speech) must showcase:
 * Your knowledge source and why you picked it. How niche is it, and how did the bare LLM do on your questions?
-* A live demo of the UI with one question where **the agent beat RAG** and, if you found one, one where **RAG beat the agent** (or where the agent wasted many steps on an easy question). Walk us through the agent's steps.
+* A demo of the UI (live is best, but a recording or screenshots are fine) with one question where **the agent beat RAG** and, if you found one, one where **RAG beat the agent** (or where the agent wasted many steps on an easy question). Walk us through the agent's steps.
 * The results table and your verdict: for your data, would you ship RAG or the agent, and why? Take quality, latency and cost into account.
 * **Prompt caching:** explain how prompt caching works in commercial LLM APIs (e.g. Anthropic and OpenAI): what exactly gets cached, why the cache works on a **prefix** of the prompt, and why the order of the prompt matters (static content first, the question last). Explain what it means that **the cache is ephemeral**: how long a cached prefix lives, what refreshes it and what happens when it expires. Finally, connect it to this homework: **why does caching matter much more for the agent than for RAG?** (Hint: think about what the agent sends to the API on every step of the loop.)
 * Main problems encountered (for others to learn from your mistakes).
